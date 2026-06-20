@@ -1,22 +1,5 @@
 # 📦 SmartWatch Store - Product & Order Management System
 
-A robust, full-featured **ASP.NET MVC 5** web application designed for a SmartWatch retail store. This application manages **Products**, **Product Categories**, **Customers**, and processes customer orders using a dynamic **Master-Detail** entry form. 
-
----
-
-## 🚀 Key Features
-
-* **Dynamic Master-Detail Ordering:** Allows adding, updating, and removing multiple order items dynamically on a single screen without page refreshes, powered by jQuery.
-* **Automatic Customer Management:** Automatically detects existing customers based on their contact number to update their profiles, or registers them as new customers upon order placement.
-* **Real-time Stock Validation:** Validates product stock availability (`AvailableQuantity`) in real-time before completing orders, preventing overselling.
-* **Automated Stock Restoration:** Modifying or deleting an order automatically restores/adjusts product stock levels in the database.
-* **Transactional Integrity:** Utilizes `TransactionScope` to ensure that either all database changes (orders, details, stock updates) succeed together, or roll back safely in case of failure.
-* **Product CRUD with Image Upload:** Supports adding products with image uploads (saved physically in `~/Images` directory), automatically clean up old images when a product image is updated or deleted.
-* **AJAX Status Toggle:** Admins can toggle product availability (`IsActive` status) instantly via AJAX.
-
----
-
-## 🛠️ Tech Stack & Libraries
 
 * **Backend Framework:** ASP.NET MVC 5 (C#) on .NET Framework 4.8
 * **Database & ORM:** Entity Framework 6 (EDMX Database First Approach)
