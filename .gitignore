@@ -1,0 +1,48 @@
+## Ignore Visual Studio temporary files, build results, and user-specific files.
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# User-specific files (MonoDevelop/Xamarin Studio)
+*.userprefs
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Re]leases/
+x64/
+x86/
+build/
+bld/
+[Bb]in/
+[Oo]bj/
+[Llog]/
+
+# Visual Studio 2015/2017/2019/2022 cache directory
+.vs/
+
+# MSTest test Results
+[Test]Result*/
+[Build]Result*/
+
+# Operating System Files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# NuGet Packages (Exclude packages folder, NuGet will restore them on build)
+**/packages/*
+!**/packages/repositories.config
+
+# Ignore SQL Server database files inside App_Data (if any)
+App_Data/*.mdf
+App_Data/*.ldf
+
+# Web publishing / deployment outputs
+*.Publish.xml
+*.pubxml
+*.pubxml.user
